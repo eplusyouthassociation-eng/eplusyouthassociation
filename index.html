@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E Plus Youth Association | Erasmus+ & European Youth NGO • Türkiye</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Sora', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            eublue: {
+              950: '#001540',
+              900: '#002266',
+              800: '#003399',
+              700: '#0A47BD',
+              100: '#E6EEFF',
+              50:  '#F4F7FF',
+            },
+            eugold: '#FFCC00',
+            ecogreen: {
+              800: '#0B5E46',
+              700: '#0E7C5B',
+              100: '#E0F5EE',
+            },
+            trred: '#E30A17',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .eu-hero-gradient {
+      background: linear-gradient(125deg, #001540 0%, #00287A 52%, #0B5E46 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .hover-lift {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 22px 40px -12px rgba(0, 34, 102, 0.15);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-eublue-800 selection:text-white">
+
+  <!-- Top European & Turkish Alignment Bar -->
+  <div class="bg-eublue-950 text-white text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Corner Flags: Normal crisp proportion -->
+      <div class="flex items-center gap-3">
+        <!-- EU Flag -->
+        <div class="inline-flex items-center gap-2 bg-white/10 px-2.5 py-1 rounded-md border border-white/15" title="European Union Youth Programs">
+          <svg class="w-6 h-4 rounded-[2px] shadow-xs shrink-0" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+            <rect width="30" height="20" fill="#003399"/>
+            <g fill="#FFCC00">
+              <circle cx="15" cy="3.8" r="1.15"/>
+              <circle cx="15" cy="16.2" r="1.15"/>
+              <circle cx="8.8" cy="10" r="1.15"/>
+              <circle cx="21.2" cy="10" r="1.15"/>
+              <circle cx="10.6" cy="5.6" r="1.15"/>
+              <circle cx="19.4" cy="5.6" r="1.15"/>
+              <circle cx="10.6" cy="14.4" r="1.15"/>
+              <circle cx="19.4" cy="14.4" r="1.15"/>
+              <circle cx="12.5" cy="4.3" r="1.15"/>
+              <circle cx="17.5" cy="4.3" r="1.15"/>
+              <circle cx="12.5" cy="15.7" r="1.15"/>
+              <circle cx="17.5" cy="15.7" r="1.15"/>
+            </g>
+          </svg>
+          <span class="font-semibold tracking-wide text-[11px] text-eugold">ERASMUS+ & ESC</span>
+        </div>
+
+        <!-- Turkish Flag -->
+        <div class="inline-flex items-center gap-2 bg-white/10 px-2.5 py-1 rounded-md border border-white/15" title="Aligned with Türkiye Youth Work">
+          <svg class="w-6 h-4 rounded-[2px] shadow-xs shrink-0" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+            <rect width="30" height="20" fill="#E30A17"/>
+            <circle cx="11.2" cy="10" r="4.6" fill="#FFFFFF"/>
+            <circle cx="12.5" cy="10" r="3.7" fill="#E30A17"/>
+            <polygon points="17.3,10 15.2,10.7 16.5,8.9 16.5,11.1 15.2,9.3" fill="#FFFFFF"/>
+          </svg>
+          <span class="font-semibold tracking-wide text-[11px] text-white">TÜRKİYE</span>
+        </div>
+
+        <span class="hidden lg:inline text-slate-300 pl-1" data-i18n="top_tagline">
+          Youth Mobility • Digital & AI Literacy • Inclusion • Green Transition • Muğla
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="mailto:eplusyouthassociation@gmail.com" class="text-slate-200 hover:text-eugold transition font-medium">
+          eplusyouthassociation@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-11 h-11 rounded-xl bg-eublue-800 flex items-center justify-center shadow-md relative overflow-hidden group-hover:bg-eublue-900 transition">
+          <span class="font-display font-extrabold text-white text-xl tracking-tighter">E<span class="text-eugold">+</span></span>
+          <span class="absolute bottom-0 inset-x-0 h-1.5 bg-ecogreen-700"></span>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-lg sm:text-xl text-eublue-950 block leading-none tracking-tight">
+            E Plus Youth Association
+          </span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-ecogreen-700 mt-1 block">
+            E+ Gençlik Derneği • Muğla, Türkiye
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="#priorities" class="hover:text-eublue-800 transition" data-i18n="nav_priorities">EU Priorities</a>
+        <a href="#projects" class="hover:text-eublue-800 transition" data-i18n="nav_projects">Projects & Exchanges</a>
+        <a href="#gallery" class="hover:text-eublue-800 transition" data-i18n="nav_gallery">Youth Action</a>
+        <a href="#founder" class="hover:text-eublue-800 transition" data-i18n="nav_founder">Founder</a>
+        <a href="#partners" class="hover:text-eublue-800 transition" data-i18n="nav_partners">Partner With Us</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="toggleLanguage()" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-xs font-bold text-eublue-950 hover:border-eublue-800 transition">
+          EN / TR
+        </button>
+        <button onclick="openModal('loginModal')" class="px-4 py-2 rounded-lg bg-eublue-800 text-white text-xs sm:text-sm font-semibold hover:bg-eublue-900 transition shadow-xs" data-i18n="nav_login">
+          Member Portal
+        </button>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg border border-slate-200 text-slate-700">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-2.5 text-sm font-semibold text-slate-700">
+      <a href="#priorities" onclick="toggleMobileMenu()" class="block py-1" data-i18n="nav_priorities">EU Priorities</a>
+      <a href="#projects" onclick="toggleMobileMenu()" class="block py-1" data-i18n="nav_projects">Projects & Exchanges</a>
+      <a href="#gallery" onclick="toggleMobileMenu()" class="block py-1" data-i18n="nav_gallery">Youth Action</a>
+      <a href="#founder" onclick="toggleMobileMenu()" class="block py-1" data-i18n="nav_founder">Founder</a>
+      <a href="#partners" onclick="toggleMobileMenu()" class="block py-1" data-i18n="nav_partners">Partner With Us</a>
+    </div>
+  </header>
+
+  <!-- Hero Banner with EU Reflection & Youth Visuals -->
+  <section class="eu-hero-gradient text-white relative overflow-hidden">
+    <!-- Decorative EU Star Ring Watermark -->
+    <svg class="absolute -right-24 -top-24 w-[520px] h-[520px] opacity-10 pointer-events-none" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="78" stroke="#FFCC00" stroke-width="2" stroke-dasharray="6 10"/>
+      <circle cx="100" cy="100" r="56" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="4 8"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Dual Alignment Pill -->
+          <div class="inline-flex flex-wrap items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-semibold">
+            <span class="text-eugold">★</span>
+            <span data-i18n="hero_badge">European Youth Cooperation • Erasmus+ KA152 / KA153 / KA210 • Türkiye</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] leading-[1.12] tracking-tight" data-i18n="hero_title">
+            Connecting Young Minds Across <span class="text-eugold">Europe</span> & <span class="text-emerald-300">Türkiye</span> Through Innovation, Inclusion & Action.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            <strong>E Plus Youth Association (E+ Gençlik Derneği)</strong> is a dynamic youth organization rooted in <strong>Muğla, Türkiye</strong>. Aligned with European Union youth priorities and Türkiye's active youth ecosystem, we design impactful <strong>Erasmus+ Youth Exchanges</strong>, foster <strong>AI & Digital Technology literacy</strong>, champion <strong>social inclusion</strong>, and lead <strong>green sustainability</strong> initiatives.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#partners" class="px-6 py-3.5 rounded-xl bg-eugold text-eublue-950 font-bold text-sm hover:brightness-105 transition shadow-lg">
+              Become Our Erasmus+ Partner →
+            </a>
+            <a href="#projects" class="px-6 py-3.5 rounded-xl bg-white/12 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm transition">
+              Explore Programs & Focus Areas
+            </a>
+          </div>
+
+          <!-- Flag Alignment Strip -->
+          <div class="pt-6 border-t border-white/15 flex flex-wrap items-center gap-5 text-xs text-slate-200">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-7 h-5 rounded-[2px] shadow-sm" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+                <rect width="30" height="20" fill="#003399"/>
+                <g fill="#FFCC00">
+                  <circle cx="15" cy="3.8" r="1.15"/><circle cx="15" cy="16.2" r="1.15"/>
+                  <circle cx="8.8" cy="10" r="1.15"/><circle cx="21.2" cy="10" r="1.15"/>
+                  <circle cx="10.6" cy="5.6" r="1.15"/><circle cx="19.4" cy="5.6" r="1.15"/>
+                  <circle cx="10.6" cy="14.4" r="1.15"/><circle cx="19.4" cy="14.4" r="1.15"/>
+                  <circle cx="12.5" cy="4.3" r="1.15"/><circle cx="17.5" cy="4.3" r="1.15"/>
+                  <circle cx="12.5" cy="15.7" r="1.15"/><circle cx="17.5" cy="15.7" r="1.15"/>
+                </g>
+              </svg>
+              <span>European Youth Strategy & Erasmus+ Values</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-7 h-5 rounded-[2px] shadow-sm" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+                <rect width="30" height="20" fill="#E30A17"/>
+                <circle cx="11.2" cy="10" r="4.6" fill="#FFFFFF"/>
+                <circle cx="12.5" cy="10" r="3.7" fill="#E30A17"/>
+                <polygon points="17.3,10 15.2,10.7 16.5,8.9 16.5,11.1 15.2,9.3" fill="#FFFFFF"/>
+              </svg>
+              <span>Based in Muğla, Türkiye • Open to Global Consortia</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Banner Collage (Youngsters & Erasmus+ Collaboration) -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-white/20">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80"
+              alt="European and Turkish Youth Collaborating in Erasmus+ Exchange"
+              class="w-full h-64 sm:h-72 object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-eublue-950/90 via-eublue-950/25 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+              <div>
+                <span class="px-2.5 py-1 rounded-md bg-eugold text-eublue-950 font-extrabold text-[11px] uppercase tracking-wider">
+                  Erasmus+ Youth Mobility
+                </span>
+                <p class="font-display font-bold text-base text-white mt-1.5">
+                  Intercultural Dialogue, Non-Formal Education & Youth Empowerment
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two Mini Photo Cards -->
+          <div class="grid grid-cols-2 gap-4">
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80"
+                alt="Digital and AI Workshop for Youth"
+                class="w-14 h-14 rounded-lg object-cover shrink-0 border border-white/20"
+              />
+              <div>
+                <span class="text-[11px] font-bold text-eugold uppercase block">AI & Digital</span>
+                <span class="text-xs font-semibold text-white leading-snug block">Future-Ready Tech Skills</span>
+              </div>
+            </div>
+
+            <div class="glass-card rounded-xl p-3.5 flex items-center gap-3">
+              <img
+                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=400&q=80"
+                alt="Green Sustainability Youth Action"
+                class="w-14 h-14 rounded-lg object-cover shrink-0 border border-white/20"
+              />
+              <div>
+                <span class="text-[11px] font-bold text-emerald-300 uppercase block">Green Action</span>
+                <span class="text-xs font-semibold text-white leading-snug block">Circular Economy & Climate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- European Union Priorities Section (5 Core Pillars) -->
+  <section id="priorities" class="py-20 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-eublue-800 mb-2">
+          <span>★</span>
+          <span data-i18n="prio_kicker">Aligned With Erasmus+ Horizontal Priorities</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-eublue-950" data-i18n="prio_title">
+          Our Five Core Pillars of Youth Transformation
+        </h2>
+        <p class="text-slate-600 mt-3 text-base leading-relaxed" data-i18n="prio_subtitle">
+          Every project developed or co-hosted by E Plus Youth Association integrates the key pillars of the European Union Youth Strategy—empowering youngsters to thrive in a digital, inclusive, and sustainable Europe.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Pillar 1: Erasmus+ Youth Exchanges -->
+        <div class="p-7 rounded-2xl bg-eublue-50/70 border border-eublue-100 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-eublue-800 text-eugold flex items-center justify-center text-xl font-bold mb-5 shadow-xs">🇪🇺</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Erasmus+ Youth Exchanges & Mobility</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Organizing and partnering in <strong>KA152 Youth Exchanges</strong>, <strong>KA153 Youth Worker Mobility</strong>, and <strong>European Solidarity Corps (ESC)</strong> volunteering—using non-formal education, intercultural workshops, and Youthpass competence recognition.
+          </p>
+        </div>
+
+        <!-- Pillar 2: AI & Digital Technology Empowerment -->
+        <div class="p-7 rounded-2xl bg-indigo-50/60 border border-indigo-100 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-indigo-700 text-white flex items-center justify-center text-xl mb-5 shadow-xs">🤖</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">AI & Digital Technology Empowerment</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Bridging the digital divide by equipping young people with practical <strong>Artificial Intelligence literacy</strong>, ethical AI usage, digital content creation, media fact-checking, and modern digital tools for civic and career readiness.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Inclusion & Diversity -->
+        <div class="p-7 rounded-2xl bg-amber-50/70 border border-amber-200/70 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-amber-500 text-eublue-950 flex items-center justify-center text-xl mb-5 shadow-xs">🤝</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Inclusion & Fewer Opportunities</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Ensuring equal access for young people facing geographical, socio-economic, educational, or cultural barriers—creating safe, welcoming spaces where diverse voices shape European youth dialogue.
+          </p>
+        </div>
+
+        <!-- Pillar 4: Environment & Circular Economy -->
+        <div class="p-7 rounded-2xl bg-ecogreen-100/50 border border-emerald-200/70 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-ecogreen-700 text-white flex items-center justify-center text-xl mb-5 shadow-xs">🌱</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Green Transition & Circular Economy</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Advancing climate action, zero-waste youth habits, circular economy entrepreneurship, and eco-conscious campus & coastal practices across Muğla and partner regions.
+          </p>
+        </div>
+
+        <!-- Pillar 5: Youth Leadership & Active Citizenship -->
+        <div class="p-7 rounded-2xl bg-sky-50/70 border border-sky-200/70 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-sky-700 text-white flex items-center justify-center text-xl mb-5 shadow-xs">🚀</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Youth Empowerment & Active Citizenship</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Building leadership, public speaking, project design, and democratic participation skills so university students and local youth become proactive changemakers in their communities.
+          </p>
+        </div>
+
+        <!-- Pillar 6: EU-Türkiye Youth Bridge -->
+        <div class="p-7 rounded-2xl bg-rose-50/60 border border-rose-200/70 hover-lift">
+          <div class="w-12 h-12 rounded-xl bg-trred text-white flex items-center justify-center text-xl mb-5 shadow-xs">🌉</div>
+          <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">EU–Türkiye Youth Partnership Bridge</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Strengthening mutual understanding and long-term institutional partnerships between Turkish youth communities in Muğla and NGOs across EU Programme & Partner countries.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & Initiatives Showcase -->
+  <section id="projects" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">Project Portfolio & Thematic Tracks</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-eublue-950 mt-2">
+            Erasmus+ Initiatives & Youth Programs
+          </h2>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterProjects('all', this)" class="filter-btn px-4 py-2 rounded-lg text-xs font-bold bg-eublue-800 text-white transition">All Tracks</button>
+          <button onclick="filterProjects('ai', this)" class="filter-btn px-4 py-2 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:border-eublue-800 transition">AI & Digital</button>
+          <button onclick="filterProjects('inclusion', this)" class="filter-btn px-4 py-2 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:border-eublue-800 transition">Inclusion</button>
+          <button onclick="filterProjects('green', this)" class="filter-btn px-4 py-2 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:border-eublue-800 transition">Green & Circular</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <article data-category="green inclusion" class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between hover-lift">
+          <div>
+            <div class="h-44 relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Eco Cycle Youth Exchange" class="w-full h-full object-cover"/>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-md bg-eublue-800 text-white text-[11px] font-bold">KA152 Youth Exchange</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs font-bold text-ecogreen-700 uppercase tracking-wide mb-1">Sustainability & Inclusion</div>
+              <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Eco Cycle Youth: Circular Economy</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                A multicultural Erasmus+ Youth Exchange uniting youngsters from Türkiye and European partner nations to co-design zero-waste toolkits, circular habits, and inclusive green workshops.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openProjectDetail('Eco Cycle Youth: Circular Economy (KA152-YOU)', 'Designed for young participants across Türkiye and Europe, combining non-formal outdoor labs, circular economy design thinking, inclusion of youth with fewer opportunities, and Youthpass certification.')" class="w-full py-2.5 rounded-lg bg-eublue-50 hover:bg-eublue-800 hover:text-white text-eublue-900 text-xs font-bold transition">
+              Read Full Concept →
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-category="ai inclusion" class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between hover-lift">
+          <div>
+            <div class="h-44 relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="AI and Digital Youth Empowerment" class="w-full h-full object-cover"/>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-md bg-indigo-700 text-white text-[11px] font-bold">Digital & AI Track</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs font-bold text-indigo-700 uppercase tracking-wide mb-1">AI Literacy & Digital Empowerment</div>
+              <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">AI4Youth: Smart & Ethical Digital Skills</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Empowering students and young adults to harness Artificial Intelligence responsibly for social innovation, digital storytelling, employability, and combating online misinformation.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openProjectDetail('AI4Youth: Smart & Ethical Digital Skills', 'Hands-on digital empowerment workshops helping youth master generative AI tools, digital collaboration, online safety, and creative media production for NGOs and community initiatives.')" class="w-full py-2.5 rounded-lg bg-eublue-50 hover:bg-eublue-800 hover:text-white text-eublue-900 text-xs font-bold transition">
+              Read Full Concept →
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-category="inclusion green ai" class="project-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between hover-lift">
+          <div>
+            <div class="h-44 relative overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="Inclusive Youth Leadership" class="w-full h-full object-cover"/>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-md bg-ecogreen-700 text-white text-[11px] font-bold">Inclusion & Civic Action</span>
+            </div>
+            <div class="p-6">
+              <div class="text-xs font-bold text-amber-700 uppercase tracking-wide mb-1">Equal Access & Empowerment</div>
+              <h3 class="font-display font-bold text-xl text-eublue-950 mb-2.5">Open Horizons: Inclusive Youth Bridge</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Mentoring university students and youth with fewer opportunities in Muğla to step into European Solidarity Corps volunteering, international youth exchanges, and civic leadership.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button onclick="openProjectDetail('Open Horizons: Inclusive Youth Bridge', 'Peer-led guidance, intercultural preparation sessions, and inclusive mobility support ensuring first-time participants can confidently join Erasmus+ and ESC opportunities across Europe.')" class="w-full py-2.5 rounded-lg bg-eublue-50 hover:bg-eublue-800 hover:text-white text-eublue-900 text-xs font-bold transition">
+              Read Full Concept →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Youth Action & Erasmus+ Spirit Photo Banner -->
+  <section id="gallery" class="py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">Youth In Action</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-eublue-950 mt-2">
+          Non-Formal Learning, Teamwork & European Solidarity
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          From interactive brainstorming sessions and digital innovation labs to outdoor environmental action—our approach places young people at the center of every solution.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80" alt="Intercultural Youth Group" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-eublue-950/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold text-eugold uppercase">Interculturality</span>
+            <p class="font-display font-bold text-sm mt-0.5">Cross-Border Youth Friendship</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Digital & AI Learning" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-eublue-950/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold text-eugold uppercase">AI & Digital Tech</span>
+            <p class="font-display font-bold text-sm mt-0.5">Hands-On Innovation Labs</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Youth Project Co-Creation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-eublue-950/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold text-eugold uppercase">Empowerment</span>
+            <p class="font-display font-bold text-sm mt-0.5">Youth-Led Project Design</p>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden h-64 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Environmental Stewardship" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-eublue-950/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 text-white">
+            <span class="text-[11px] font-bold text-emerald-300 uppercase">Sustainability</span>
+            <p class="font-display font-bold text-sm mt-0.5">Green Transition in Action</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formal Founder & President Profile Section -->
+  <section id="founder" class="py-20 bg-eublue-50/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">Executive Leadership</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-eublue-950 mt-2">
+          Founder & President
+        </h2>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-11 shadow-md">
+        <div class="flex flex-col md:flex-row gap-8 items-start">
+          <!-- Formal Monogram Crest -->
+          <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-eublue-900 to-eublue-800 text-white flex flex-col items-center justify-center shrink-0 shadow-lg border-b-4 border-eugold">
+            <span class="font-display font-extrabold text-3xl tracking-tight">NA</span>
+            <span class="text-[10px] uppercase tracking-widest text-eugold font-bold mt-0.5">Founder</span>
+          </div>
+
+          <!-- Formal Biography -->
+          <div class="space-y-4 flex-1">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+              <div>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-eublue-950">Naeem Abbas</h3>
+                <p class="text-sm font-bold text-eublue-800 mt-0.5">
+                  Founder & President • E Plus Youth Association (E+ Gençlik Derneği)
+                </p>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-6 h-4 rounded-[2px] shadow-2xs" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="30" height="20" fill="#003399"/>
+                  <g fill="#FFCC00">
+                    <circle cx="15" cy="3.8" r="1.15"/><circle cx="15" cy="16.2" r="1.15"/>
+                    <circle cx="8.8" cy="10" r="1.15"/><circle cx="21.2" cy="10" r="1.15"/>
+                    <circle cx="10.6" cy="5.6" r="1.15"/><circle cx="19.4" cy="5.6" r="1.15"/>
+                    <circle cx="10.6" cy="14.4" r="1.15"/><circle cx="19.4" cy="14.4" r="1.15"/>
+                    <circle cx="12.5" cy="4.3" r="1.15"/><circle cx="17.5" cy="4.3" r="1.15"/>
+                    <circle cx="12.5" cy="15.7" r="1.15"/><circle cx="17.5" cy="15.7" r="1.15"/>
+                  </g>
+                </svg>
+                <svg class="w-6 h-4 rounded-[2px] shadow-2xs" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="30" height="20" fill="#E30A17"/>
+                  <circle cx="11.2" cy="10" r="4.6" fill="#FFFFFF"/>
+                  <circle cx="12.5" cy="10" r="3.7" fill="#E30A17"/>
+                  <polygon points="17.3,10 15.2,10.7 16.5,8.9 16.5,11.1 15.2,9.3" fill="#FFFFFF"/>
+                </svg>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+              <strong>Naeem Abbas</strong> is the Founder and President of <strong>E Plus Youth Association (E+ Gençlik Derneği)</strong>, established in <strong>Muğla, Türkiye</strong>. Currently pursuing his university studies at <strong>Muğla Sıtkı Koçman University</strong>, he brings firsthand international experience as an active <strong>Erasmus+ participant</strong> across multiple European youth mobility projects, alongside a strong foundation in digital technology, artificial intelligence literacy, and sustainable development.
+            </p>
+
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+              Driven by a commitment to inclusive youth empowerment and European–Turkish cooperation, he founded E Plus Youth Association to create accessible pathways for young people—particularly students and youth with fewer opportunities—to engage in international exchanges, digital innovation, and environmental stewardship. He warmly welcomes new partnerships with European and international NGOs, youth organizations, and educational institutions.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-3 pt-2">
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-eublue-800 block">Academic Affiliation</span>
+                <span class="text-xs font-semibold text-slate-800 mt-1 block">University Student • Muğla Sıtkı Koçman University</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-eublue-800 block">European Experience</span>
+                <span class="text-xs font-semibold text-slate-800 mt-1 block">Previous Erasmus+ Youth Exchange Participant & Project Developer</span>
+              </div>
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ecogreen-700 block">Partnership Vision</span>
+                <span class="text-xs font-semibold text-slate-800 mt-1 block">Open to EU & International Erasmus+ Consortia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership Invitation & Erasmus+ Partner Card -->
+  <section id="partners" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Partner Info Card -->
+        <div class="lg:col-span-6 bg-eublue-950 text-white rounded-3xl p-8 sm:p-9 shadow-xl space-y-6">
+          <div class="flex items-center justify-between gap-3 border-b border-white/15 pb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-eugold">Call For Partners</span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl mt-1">Let's Build Erasmus+ Projects Together</h2>
+            </div>
+            <button onclick="copyPartnerInfo()" id="copyPartnerBtn" class="px-4 py-2 rounded-lg bg-eugold text-eublue-950 font-bold text-xs hover:brightness-105 transition shrink-0">
+              📋 Copy PIF Summary
+            </button>
+          </div>
+
+          <p class="text-sm text-slate-200 leading-relaxed">
+            We are actively looking forward to establishing reliable, long-term partnerships with youth NGOs, municipalities, universities, and informal youth groups across Europe and Türkiye for upcoming <strong>Erasmus+ (KA152, KA153, KA210)</strong> and <strong>European Solidarity Corps</strong> calls.
+          </p>
+
+          <div class="space-y-3 text-sm bg-white/5 p-5 rounded-2xl border border-white/10">
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Legal Name:</span>
+              <span class="font-semibold text-right">E Plus Youth Association (E+ Gençlik Derneği)</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">President:</span>
+              <span class="font-semibold text-right">Naeem Abbas</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Base Location:</span>
+              <span class="font-semibold text-right">Muğla, Türkiye</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Official Email:</span>
+              <span class="font-semibold text-eugold text-right">eplusyouthassociation@gmail.com</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Thematic Expertise:</span>
+              <span class="font-semibold text-right">Youth Exchanges, AI & Digital Skills, Inclusion, Sustainability</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Partnership & Inquiry Form -->
+        <div class="lg:col-span-6 bg-slate-50 rounded-3xl border border-slate-200 p-8 sm:p-9">
+          <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">Partnership & Contact</span>
+          <h3 class="font-display font-bold text-2xl text-eublue-950 mt-1 mb-2">Send a Partnership Proposal</h3>
+          <p class="text-sm text-slate-600 mb-6">
+            Share your organization's PIF, project concept, or collaboration inquiry—our team in Muğla responds promptly.
+          </p>
+
+          <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Contact Name & Organization</label>
+                <input type="text" id="senderName" required placeholder="e.g. Elena / Youth Europe NGO" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:border-eublue-800">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Organization Email</label>
+                <input type="email" id="senderEmail" required placeholder="partner@ngo.eu" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:border-eublue-800">
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Action Type / Topic</label>
+              <input type="text" id="senderTopic" required placeholder="KA152 Youth Exchange / AI & Digital / Inclusion / Green" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:border-eublue-800">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Partnership Message</label>
+              <textarea id="senderMessage" rows="3" required placeholder="Tell us about your organization and how we can collaborate..." class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:border-eublue-800"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-eublue-800 text-white font-bold text-sm hover:bg-eublue-900 transition shadow-sm">
+              Connect via Email →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-eublue-950 text-slate-300 py-10 px-4 border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <!-- EU + TR Footer Flags -->
+        <svg class="w-6 h-4 rounded-[2px]" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+          <rect width="30" height="20" fill="#003399"/>
+          <g fill="#FFCC00">
+            <circle cx="15" cy="3.8" r="1.15"/><circle cx="15" cy="16.2" r="1.15"/>
+            <circle cx="8.8" cy="10" r="1.15"/><circle cx="21.2" cy="10" r="1.15"/>
+            <circle cx="10.6" cy="5.6" r="1.15"/><circle cx="19.4" cy="5.6" r="1.15"/>
+            <circle cx="10.6" cy="14.4" r="1.15"/><circle cx="19.4" cy="14.4" r="1.15"/>
+            <circle cx="12.5" cy="4.3" r="1.15"/><circle cx="17.5" cy="4.3" r="1.15"/>
+            <circle cx="12.5" cy="15.7" r="1.15"/><circle cx="17.5" cy="15.7" r="1.15"/>
+          </g>
+        </svg>
+        <svg class="w-6 h-4 rounded-[2px]" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+          <rect width="30" height="20" fill="#E30A17"/>
+          <circle cx="11.2" cy="10" r="4.6" fill="#FFFFFF"/>
+          <circle cx="12.5" cy="10" r="3.7" fill="#E30A17"/>
+          <polygon points="17.3,10 15.2,10.7 16.5,8.9 16.5,11.1 15.2,9.3" fill="#FFFFFF"/>
+        </svg>
+        <span class="font-display font-bold text-white text-sm">
+          E Plus Youth Association <span class="text-eugold">•</span> E+ Gençlik Derneği
+        </span>
+      </div>
+      <div>Muğla, Türkiye • eplusyouthassociation@gmail.com</div>
+      <div class="text-slate-400">© 2026 E Plus Youth Association. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Member Portal Modal -->
+  <div id="loginModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative border border-slate-200">
+      <button onclick="closeModal('loginModal')" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800 font-bold">✕</button>
+      <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">E+ Association Portal</span>
+      <h3 class="font-display font-bold text-2xl text-eublue-950 mt-1 mb-4">Board & Member Sign In</h3>
+      <form onsubmit="handleLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Official Email</label>
+          <input type="email" id="loginEmail" required placeholder="eplusyouthassociation@gmail.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-eublue-800">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
+          <input type="password" id="loginPass" required placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-eublue-800">
+        </div>
+        <p id="loginFeedback" class="text-xs font-semibold text-eublue-800 hidden"></p>
+        <button type="submit" class="w-full py-3 rounded-xl bg-eublue-800 text-white font-bold text-sm hover:bg-eublue-900 transition">
+          Access Portal
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-7 shadow-2xl relative border border-slate-200">
+      <button onclick="closeModal('projectModal')" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800 font-bold">✕</button>
+      <span class="text-xs font-bold uppercase tracking-widest text-eublue-800">Erasmus+ Project Brief</span>
+      <h3 id="modalProjTitle" class="font-display font-bold text-2xl text-eublue-950 mt-1 mb-3"></h3>
+      <p id="modalProjDesc" class="text-sm text-slate-600 leading-relaxed mb-6"></p>
+      <div class="flex justify-end gap-3">
+        <button onclick="closeModal('projectModal')" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700">Close</button>
+        <a href="#partners" onclick="closeModal('projectModal')" class="px-5 py-2 rounded-xl bg-eublue-800 text-white text-xs font-bold">Partner on This Project</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        top_tagline: "Youth Mobility • Digital & AI Literacy • Inclusion • Green Transition • Muğla",
+        nav_priorities: "EU Priorities",
+        nav_projects: "Projects & Exchanges",
+        nav_gallery: "Youth Action",
+        nav_founder: "Founder",
+        nav_partners: "Partner With Us",
+        nav_login: "Member Portal",
+        hero_badge: "European Youth Cooperation • Erasmus+ KA152 / KA153 / KA210 • Türkiye",
+        hero_title: "Connecting Young Minds Across Europe & Türkiye Through Innovation, Inclusion & Action.",
+        hero_desc: "E Plus Youth Association (E+ Gençlik Derneği) is a dynamic youth organization rooted in Muğla, Türkiye. Aligned with European Union youth priorities and Türkiye's active youth ecosystem, we design impactful Erasmus+ Youth Exchanges, foster AI & Digital Technology literacy, champion social inclusion, and lead green sustainability initiatives.",
+        prio_kicker: "Aligned With Erasmus+ Horizontal Priorities",
+        prio_title: "Our Five Core Pillars of Youth Transformation",
+        prio_subtitle: "Every project developed or co-hosted by E Plus Youth Association integrates the key pillars of the European Union Youth Strategy—empowering youngsters to thrive in a digital, inclusive, and sustainable Europe."
+      },
+      tr: {
+        top_tagline: "Gençlik Hareketliliği • Dijital & Yapay Zeka Okuryazarlığı • Kapsayıcılık • Yeşil Dönüşüm • Muğla",
+        nav_priorities: "AB Öncelikleri",
+        nav_projects: "Projeler & Değişimler",
+        nav_gallery: "Gençlik Eylemi",
+        nav_founder: "Kurucu",
+        nav_partners: "Ortaklık",
+        nav_login: "Üye Portalı",
+        hero_badge: "Avrupa Gençlik İş Birliği • Erasmus+ KA152 / KA153 / KA210 • Türkiye",
+        hero_title: "Avrupa ve Türkiye'deki Genç Zihinleri İnovasyon, Kapsayıcılık ve Eylemle Buluşturuyoruz.",
+        hero_desc: "E Plus Youth Association (E+ Gençlik Derneği), Muğla, Türkiye merkezli dinamik bir gençlik kuruluşudur. Avrupa Birliği gençlik öncelikleri ve Türkiye'nin aktif gençlik ekosistemiyle uyumlu olarak Erasmus+ Gençlik Değişimleri, Yapay Zeka ve Dijital Teknoloji okuryazarlığı, sosyal kapsayıcılık ve yeşil sürdürülebilirlik projeleri yürütür.",
+        prio_kicker: "Erasmus+ Yatay Öncelikleriyle Uyumlu",
+        prio_title: "Gençlik Dönüşümünde Temel Alanlarımız",
+        prio_subtitle: "E Plus Youth Association tarafından geliştirilen her proje, gençlerin dijital, kapsayıcı ve sürdürülebilir bir Avrupa'da güçlenmesini hedefler."
+      }
+    };
+
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'tr' : 'en';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-eublue-800', 'text-white');
+        b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+      });
+      btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+      btn.classList.add('bg-eublue-800', 'text-white');
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        const cats = card.getAttribute('data-category');
+        if (category === 'all' || cats.includes(category)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    function openProjectDetail(title, desc) {
+      document.getElementById('modalProjTitle').textContent = title;
+      document.getElementById('modalProjDesc').textContent = desc;
+      openModal('projectModal');
+    }
+
+    function copyPartnerInfo() {
+      const text = `Organization: E Plus Youth Association (E+ Gençlik Derneği)\nFounder & President: Naeem Abbas (University Student at Muğla Sıtkı Koçman University & Previous Erasmus+ Participant)\nLocation: Muğla, Türkiye\nEmail: eplusyouthassociation@gmail.com\nFocus Areas: Erasmus+ Youth Exchanges, AI & Digital Technology, Inclusion & Fewer Opportunities, Green Sustainability`;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('copyPartnerBtn');
+        btn.textContent = '✓ Copied!';
+        setTimeout(() => { btn.textContent = '📋 Copy PIF Summary'; }, 2200);
+      });
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value;
+      const email = document.getElementById('senderEmail').value;
+      const topic = encodeURIComponent(`Erasmus+ Partnership: ${document.getElementById('senderTopic').value}`);
+      const body = encodeURIComponent(`From: ${name} (${email})\n\n${document.getElementById('senderMessage').value}`);
+      window.location.href = `mailto:eplusyouthassociation@gmail.com?subject=${topic}&body=${body}`;
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+      const feedback = document.getElementById('loginFeedback');
+      feedback.classList.remove('hidden');
+      if (email === 'eplusyouthassociation@gmail.com') {
+        feedback.textContent = '✓ Welcome, President Naeem Abbas!';
+      } else {
+        feedback.textContent = '✓ Portal request forwarded to eplusyouthassociation@gmail.com.';
+      }
+    }
+  </script>
+</body>
+</html>
